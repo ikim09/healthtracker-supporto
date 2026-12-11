@@ -48,8 +48,8 @@
     <br>
     <p><strong>Titolare:</strong> Michele Luciano (ikim)</p>
     <p><strong>Contatto:</strong> micheleluciano9.ml@gmail.com</p>
-    <p><strong>Ultimo aggiornamento:</strong> 24 ottobre 2026</p>
-    <p><strong>Versione dell'app:</strong> 1.0.6</p>
+    <p><strong>Ultimo aggiornamento:</strong> 11 dicembre 2026</p>
+    <p><strong>Versione dell'app:</strong> 1.0.15</p>
   </div>
  
   <div class="card">
@@ -68,7 +68,7 @@
       <li>dati importati dall'app Salute, se scegli di importarli (elenco completo più sotto)</li>
     </ul>
     <br>
-    <p>…sono archiviate <strong>esclusivamente sul dispositivo</strong> nella memoria locale dell'app (IndexedDB). Nessuna di queste informazioni viene trasmessa a server, servizi cloud o terze parti, né a noi sviluppatori: non abbiamo alcun modo di accedervi.</p>
+    <p>…sono archiviate <strong>esclusivamente sul dispositivo</strong> nella memoria locale dell'app (IndexedDB). Nessuna di queste informazioni viene trasmessa a server, servizi cloud o terze parti, né a noi sviluppatori: non abbiamo alcun modo di accedervi. L'unica eccezione è la sincronizzazione con iCloud, solo se scegli di accenderla (vedi più sotto): anche in quel caso i dati vanno nel <strong>tuo</strong> iCloud, cifrati, e noi non li vediamo.</p>
   </div>
  
   <div class="card">
@@ -153,6 +153,17 @@
   </div>
  
   <div class="card">
+    <h2>☁️ Sincronizzazione con iCloud</h2>
+    <div class="divider"></div>
+    <div class="badge">✓ Spenta finché non la accendi tu</div>
+    <p>Sull'iPhone e sull'iPad, con lo Sblocco Completo, puoi tenere gli stessi dati su più dispositivi con lo stesso ID Apple. La sincronizzazione è <strong>spenta di serie</strong>: parte solo se la accendi da <em>Impostazioni → iCloud</em>, e da lì la spegni quando vuoi, scegliendo anche se cancellare la copia su iCloud.</p>
+    <br>
+    <p>I dati vanno nel <strong>database privato del tuo account iCloud</strong> (Apple CloudKit), che è tuo: noi sviluppatori non possiamo leggerlo e non abbiamo alcun server nostro. I contenuti sono <strong>cifrati end-to-end</strong> con le chiavi del tuo account iCloud; i file allegati (foto e PDF) vengono inoltre cifrati sul dispositivo prima di essere caricati. In chiaro restano solo il nome tecnico di ogni voce e la data della sua ultima modifica.</p>
+    <br>
+    <p>L'App non scrive nulla nell'app Salute e <strong>non carica su iCloud i dati letti dall'app Salute</strong>. Niente di ciò che viene sincronizzato è usato per pubblicità o statistiche, né condiviso con terzi. La conservazione su iCloud è regolata dall'informativa privacy di Apple.</p>
+  </div>
+ 
+  <div class="card">
     <h2>💳 Acquisti in-app</h2>
     <div class="divider"></div>
     <p>L'App può offrire uno sblocco a pagamento di alcune funzioni. Il pagamento è <strong>gestito interamente da Apple</strong> tramite il tuo ID Apple: non riceviamo né trattiamo i dati della tua carta o del tuo metodo di pagamento. L'App comunica con i server Apple solo per verificare l'avvenuto acquisto e per ripristinarlo su altri dispositivi; in questo scambio <strong>non sono coinvolti dati sanitari</strong>. Il trattamento operato da Apple è regolato dalla informativa privacy di Apple.</p>
@@ -161,7 +172,7 @@
   <div class="card">
     <h2>👤 Servizi di terze parti</h2>
     <div class="divider"></div>
-    <p>L'App <strong>non integra</strong> strumenti di analisi, tracciamento o pubblicità (nessun Google Analytics, Firebase, SDK pubblicitari o simili). Non vengono utilizzati cookie né tecnologie di profilazione. L'unica comunicazione di rete possibile è quella con i server Apple per gli acquisti, descritta sopra.</p>
+    <p>L'App <strong>non integra</strong> strumenti di analisi, tracciamento o pubblicità (nessun Google Analytics, Firebase, SDK pubblicitari o simili). Non vengono utilizzati cookie né tecnologie di profilazione. Le uniche comunicazioni di rete possibili sono con i server Apple: per gli acquisti e, se la accendi, per la sincronizzazione con iCloud, entrambe descritte sopra.</p>
   </div>
  
   <div class="card">
@@ -170,6 +181,7 @@
     <p>Sui telefoni Android valgono le stesse regole: i dati restano nella memoria dell'App sul dispositivo e non vengono trasmessi a nessuno. Cambia solo qualche servizio del telefono:</p>
     <ul>
       <li><strong>l'importazione dall'app Salute non c'è</strong>: l'App per Android non legge Health Connect né altri archivi di dati sanitari del telefono, e non ne chiede il permesso</li>
+      <li><strong>la sincronizzazione con iCloud non c'è</strong>: su Android i dati non vengono copiati su nessun cloud</li>
       <li><strong>il collegamento con LifeHub, il widget e l'aggiunta al Calendario non ci sono</strong>: esistono solo su iPhone</li>
       <li><strong>gli acquisti</strong> sono gestiti da Google Play tramite il tuo account Google: non riceviamo né trattiamo i dati del tuo metodo di pagamento. L'App comunica con Google Play solo per verificare l'acquisto e per ripristinarlo; il trattamento operato da Google è regolato dall'informativa privacy di Google</li>
       <li><strong>il backup automatico di Google è disattivato per quest'App</strong>: i dati del diario non vengono copiati su Google Drive né trasferiti da soli a un telefono nuovo. Per portarli altrove c'è il backup dell'App, che crei tu e salvi dove vuoi</li>
